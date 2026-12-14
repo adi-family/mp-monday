@@ -1,0 +1,6 @@
+name = "monday.com"
+description = "monday.com's official remote MCP server — query boards, create and update items, statuses, columns, and project updates."
+
+[transport]
+kind = "http"
+url = "https://mcp.monday.com/mcp"
